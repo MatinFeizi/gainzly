@@ -4,6 +4,17 @@ A mobile workout tracker developed for IKT205 (Application Development) at the U
 
 This is a portfolio snapshot of a student project completed in May 2025, not a maintained or production-ready application. The original Android build was distributed through Google Play internal testing, not publicly released.
 
+## Application Screenshots
+
+<p align="center">
+  <img src="screenshots/home.png" width="250" />
+  <img src="screenshots/workout.png" width="250" />
+  <img src="screenshots/progress.png" width="250" />
+</p>
+
+Original application screenshots from May 2025.
+
+
 ## Features
 
 - Email/password registration and login
