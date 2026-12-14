@@ -4,6 +4,15 @@ A mobile workout tracker developed for IKT205 (Application Development) at the U
 
 This is a portfolio snapshot of a student project completed in May 2025, not a maintained or production-ready application. The original Android build was distributed through Google Play internal testing, not publicly released.
 
+## Application Demonstration
+
+[![Watch the Gainzly Demo](https://img.youtube.com/vi/fSGeCHOVW9Q/0.jpg)](https://www.youtube.com/watch?v=fSGeCHOVW9Q)
+
+[Watch the full demonstration on YouTube](https://www.youtube.com/watch?v=fSGeCHOVW9Q)
+
+Original narrated demonstration recorded in May 2025 by Matin Feizi and Kha Manh Doan as part of IKT205 Application Development at the University of Agder (UiA).
+
+
 ## Application Screenshots
 
 <p align="center">
